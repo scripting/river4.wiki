@@ -30,6 +30,4 @@ I'm working on callbacks in River4. This page describes how it works, while I'm 
 
 #### Example of a script
 
-This doesn't do anything interesting, but illustrates the ideas in this doc.
-
-xxx
+This [example text](https://gist.github.com/scripting/1737c886c4f653758033) doesn't do anything interesting, but illustrates the ideas in this doc.
