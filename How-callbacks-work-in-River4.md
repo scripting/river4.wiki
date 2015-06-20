@@ -12,7 +12,7 @@ I'm working on callbacks in River4. This page describes how it works, while I'm 
 
 #### Example of a script
 
-This [example text](https://gist.github.com/scripting/1737c886c4f653758033) doesn't do anything interesting, but illustrates the ideas in this doc.
+This [example script](https://gist.github.com/scripting/1737c886c4f653758033) doesn't do anything interesting, but illustrates the ideas in this doc.
 
 #### The data sub-folder
 
