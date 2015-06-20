@@ -27,3 +27,9 @@ I'm working on callbacks in River4. This page describes how it works, while I'm 
 3. How often to save localStorage? I have it done in the everyMinute script. In nodeRunner it's in everySecond. I'm not sure about the tradeoffs.
 
 4. How to test? I want to release this to Andrew for testing asap, but don't want to release it to all River4 users until it's had somewhat of a burn-in.
+
+#### Example of a script
+
+This doesn't do anything interesting, but illustrates the ideas in this doc.
+
+xxx
