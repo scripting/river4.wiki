@@ -10,6 +10,10 @@ I'm working on callbacks in River4. This page describes how it works, while I'm 
 
 3. The scripts have three pseudo-globals they can use and/or modify: urlfeed, itemFromParser and itemFromRiver. urlfeed is the HTTP address of the feed, its identifier. itemFromParser is an object containing all the data we received from FeedParser. itemFromRiver is the actual object in the river for today. You can add data or modify data in this record, and it will be saved to the river. The items you add can be accessed in other callbacks. 
 
+#### Example of a script
+
+This [example text](https://gist.github.com/scripting/1737c886c4f653758033) doesn't do anything interesting, but illustrates the ideas in this doc.
+
 #### The data sub-folder
 
 1. There's a new sub-folder of the River4 folder called data. It will hold data files created and managed by the application. 
@@ -27,7 +31,3 @@ I'm working on callbacks in River4. This page describes how it works, while I'm 
 3. How often to save localStorage? I have it done in the everyMinute script. In nodeRunner it's in everySecond. I'm not sure about the tradeoffs.
 
 4. How to test? I want to release this to Andrew for testing asap, but don't want to release it to all River4 users until it's had somewhat of a burn-in.
-
-#### Example of a script
-
-This [example text](https://gist.github.com/scripting/1737c886c4f653758033) doesn't do anything interesting, but illustrates the ideas in this doc.
