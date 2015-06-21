@@ -14,6 +14,8 @@ I'm working on callbacks in River4. This page describes how it works, while I'm 
 
 This [example script](https://gist.github.com/scripting/1737c886c4f653758033) doesn't do anything interesting, but illustrates the ideas in this doc.
 
+I let this script run as a callback for a few hours producing [this](https://gist.github.com/scripting/1295c94547e76eef3b06) localStorage.json file. 
+
 #### The data sub-folder
 
 1. There's a new sub-folder of the River4 folder called data. It will hold data files created and managed by the application. 
