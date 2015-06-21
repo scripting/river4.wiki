@@ -10,11 +10,17 @@ I'm working on callbacks in River4. This page describes how it works, while I'm 
 
 3. The scripts have three pseudo-globals they can use and/or modify: urlfeed, itemFromParser and itemFromRiver. urlfeed is the HTTP address of the feed, its identifier. itemFromParser is an object containing all the data we received from FeedParser. itemFromRiver is the actual object in the river for today. You can add data or modify data in this record, and it will be saved to the river. The items you add can be accessed in other callbacks. 
 
-#### Example of a script
+#### Your first callback
 
-This [example script](https://gist.github.com/scripting/1737c886c4f653758033) doesn't do anything interesting, but illustrates the ideas in this doc.
+Here's the [script](https://gist.github.com/scripting/1737c886c4f653758033) I wrote to test the addToRiver callbacks. You should be able to run it on your River4 installation.
 
-I let this script run as a callback for a few hours producing [this](https://gist.github.com/scripting/1295c94547e76eef3b06) localStorage.json file. 
+To do so, launch River4. It should create a callbacks folder and an addToRiver sub-folder when the first new item comes in. 
+
+2. Save a copy of this script in the addToRiver sub-folder.
+
+3. Wait until some new items come in.
+
+4. Look in data/localstorage.json. You should see some data. Here's an [example](https://gist.github.com/scripting/1295c94547e76eef3b06)  from my server after I ran it for a while. 
 
 #### The data sub-folder
 
@@ -24,12 +30,10 @@ I let this script run as a callback for a few hours producing [this](https://gis
 
 3. The localStorage object, stored in localStorage.json, works as it does in nodeRunner. It's a place you can store persistent data that will be around when River4 runs. Unlike browser-based localStorage, you can store any type of data, not just strings.
 
-#### Still to be worked out
+#### Notes
 
-1. How do we indicate from a script that todaysRiver is dirty and must be written?
+1. If you modified itemFromRiver in the addToRiver callback, call todaysRiverChanged (), which tells River4 to save the structure at the top of the minute.
 
-2. What about callbacks that are running when the day rolls over? We must protect against this, because todaysRiver is changed by day rollover. 
+2. We don't roll over the day until there's been 60 seconds with no new items added to the river. We assume all the addToRiver callbacks will complete in less than a minute. 
 
-3. How often to save localStorage? I have it done in the everyMinute script. In nodeRunner it's in everySecond. I'm not sure about the tradeoffs.
-
-4. How to test? I want to release this to Andrew for testing asap, but don't want to release it to all River4 users until it's had somewhat of a burn-in.
+3. We save localStorage once a minute, if there were changes.
