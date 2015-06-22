@@ -6,9 +6,11 @@ I'm working on callbacks in River4. This page describes how it works, while I'm 
 
 2. The addToRiver sub-folder of callbacks contains scripts that are called when a new item has been added to the river.
 
-2. Each script in the addToRiver sub-folder is called once for each new object. There's no guarantee of the order in which they run. 
+2. Each script in the addToRiver sub-folder is called once for each new item. 
 
-3. The scripts have three pseudo-globals they can use and/or modify: urlfeed, itemFromParser and itemFromRiver. urlfeed is the HTTP address of the feed, its identifier. itemFromParser is an object containing all the data we received from FeedParser. itemFromRiver is the actual object in the river for today. You can add data or modify data in this record, and it will be saved to the river. The items you add can be accessed in other callbacks. 
+3. There's no guarantee of the order in which they run. 
+
+3. The scripts have three variables that are in scope when they're called that they can use and/or modify: urlfeed, itemFromParser and itemFromRiver. urlfeed is the HTTP address of the feed. itemFromParser is an object containing all the data we received from FeedParser. itemFromRiver is the actual object in the river for today. You can add data or modify data in this record, and it will be saved to the river. The items you add can be accessed in other callbacks. 
 
 #### Your first callback
 
