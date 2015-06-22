@@ -22,15 +22,15 @@ To do so, launch River4. It should create a callbacks folder and an addToRiver s
 
 3. Wait until some new items come in.
 
-4. Look in data/localstorage.json. You should see some data. Here's an [example](https://gist.github.com/scripting/1295c94547e76eef3b06)  from my server after I ran it for a while. 
+4. Look in localstorage.json (see next section). You should see some data. Here's an [example](https://gist.github.com/scripting/1295c94547e76eef3b06)  from my server after I ran it for a few hours. 
 
-#### The data sub-folder
+#### localStorage.json
 
-1. There's a new sub-folder of the River4 folder called data. It will hold data files created and managed by the application. 
+1. There's a new file maintained in your data folder, localStorage.json.
 
-2. For now the only file stored in this folder is localStorage.json. 
+2. It contains the data your callback scripts save in localStorage.
 
-3. The localStorage object, stored in localStorage.json, works as it does in nodeRunner. It's a place you can store persistent data that will be around when River4 runs. Unlike browser-based localStorage, you can store any type of data, not just strings.
+3. It's a place you can store persistent data that will be around next time River4 runs. Unlike browser-based localStorage, you can store any type of data, not just strings.
 
 #### Notes
 
