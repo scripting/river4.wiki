@@ -10,7 +10,9 @@ I'm working on callbacks in River4. This page describes how it works, while I'm 
 
 3. There's no guarantee of the order in which they run. 
 
-3. The scripts have three variables that are in scope when they're called that they can use and/or modify: urlfeed, itemFromParser and itemFromRiver. urlfeed is the HTTP address of the feed. itemFromParser is an object containing all the data we received from FeedParser. itemFromRiver is the actual object in the river for today. You can add data or modify data in this record, and it will be saved to the river. The items you add can be accessed in other callbacks. 
+3. The scripts have three variables that are in scope when they're called: urlfeed, itemFromParser and itemFromRiver. urlfeed is the HTTP address of the feed. itemFromParser is an object containing all the data we received from FeedParser. itemFromRiver is the actual object in the river for today. You can add data or modify data in this record, and it will be saved to the river. The items you add can be accessed in other callbacks. 
+
+4. To be clear, you can modify any of the three in-scope objects, but only itemFromRiver will be saved.
 
 #### Your first callback
 
